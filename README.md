@@ -1,4 +1,4 @@
-# Som++ (v1.0.0 — Public Beta)
+# Som++ (v2.0.0 — Public Beta)
 
 <div align="center">
 
